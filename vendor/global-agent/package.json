@@ -1,0 +1,7 @@
+{
+  "name": "global-agent",
+  "version": "3.0.1",
+  "description": "Minimal proxy bootstrapper stub to replace deprecated global-agent dependency.",
+  "main": "index.js",
+  "license": "BSD-3-Clause"
+}
